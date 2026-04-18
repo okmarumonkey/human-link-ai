@@ -1,0 +1,16 @@
+name: human-link-ai
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas>=2.2
+  - numpy>=1.26
+  - scikit-learn>=1.4
+  - networkx>=3.2
+  - matplotlib>=3.8
+  - streamlit>=1.34
+  - plotly>=5.20
+  - umap-learn>=0.5.6
+  - pip
+  - pip:
+      - node2vec>=0.4.6
